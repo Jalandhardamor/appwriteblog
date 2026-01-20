@@ -3,6 +3,7 @@ import { useDispatch } from "react-redux";
 import authService from "./appwrite/auth";
 import { login, logout } from "./store/authSlice";
 import { Footer, Header } from "./components";
+import { Analytics } from "@vercel/analytics/react";
 // import { Outlet } from "react-router-dom";
 
 function App() {
@@ -29,6 +30,7 @@ function App() {
         <main>{/* <Outlet /> */} Todo Footer</main>
         <Footer />
       </div>
+      <Analytics />
     </div>
   ) : null;
 }
